@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparsh | Computer Science Student</title>
+  <meta name="description" content="Portfolio of Sparsh, a first-year B.Tech CSE student learning programming and web development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-row">
+      <a class="brand" href="#home">Sparsh<span>.dev</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+      <nav id="links" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="wrap hero">
+      <div>
+        <p class="sub">Computer Science Student | Technology Enthusiast | Future Developer</p>
+        <h1>Hey, I'm <span class="grad">Sparsh.</span></h1>
+        <p>I'm a first-year B.Tech CSE student passionate about technology, programming and building things for the digital world. Currently exploring new technologies, developing my skills and turning curiosity into knowledge.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">Explore My Work</a>
+          <a class="btn ghost" href="#contact">Let's Connect</a>
+        </div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <g class="orbit" fill="none" stroke="url(#g)">
+            <circle cx="200" cy="200" r="185" stroke-dasharray="2 10"/>
+            <circle cx="200" cy="200" r="150" opacity=".35"/>
+            <circle cx="350" cy="200" r="6" fill="#22d3ee"/>
+            <circle cx="200" cy="15" r="4" fill="#3b82f6"/>
+          </g>
+          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+        </svg>
+        <pre class="code glass"><code><b>const</b> sparsh = {
+  year: <i>1</i>,
+  branch: <i>"CSE"</i>,
+  status: <i>"learning"</i>,
+  next: <i>"build"</i>
+};</code></pre>
+      </div>
+    </section>
+
+    <section id="about" class="wrap reveal">
+      <h2>About me</h2>
+      <div class="about glass">
+        <p>I'm pursuing a B.Tech in Computer Science and Engineering at Apex Institute of Technology. I'm at the beginning of my technology journey, and I enjoy finding out how things work behind the screen.</p>
+        <p>Programming, web development, AI and emerging technologies are what interest me most. My goal is to keep learning, work on practical projects, get better at solving problems and build a career in the tech industry.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap reveal">
+      <h2>Skills and technologies</h2>
+      <p>Each card shows where I am with it right now.</p>
+      <ul id="skill-list" class="grid small"></ul>
+      <noscript><p>HTML, CSS, JavaScript, C, Python, Git and GitHub, AI tools.</p></noscript>
+    </section>
+
+    <section id="projects" class="wrap reveal">
+      <h2>Projects</h2>
+      <div id="project-list" class="grid"></div>
+      <noscript><p>Turn on JavaScript to see the project list.</p></noscript>
+    </section>
+
+    <section id="education" class="wrap reveal">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li>
+          <h3>B.Tech, Computer Science and Engineering</h3>
+          <p>Apex Institute of Technology</p>
+          <p class="tag">First Year | Currently Pursuing</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="exploring" class="wrap reveal">
+      <h2>Currently Exploring</h2>
+      <ul class="explore">
+        <li>Learning programming fundamentals</li>
+        <li>Exploring web development</li>
+        <li>Understanding artificial intelligence</li>
+        <li>Improving problem-solving skills</li>
+        <li>Building practical projects</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="wrap reveal">
+      <div class="contact glass">
+        <h2>Let's Connect and Build Something.</h2>
+        <p>I'm happy to talk about projects, learning resources and student opportunities.</p>
+        <ul class="socials"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <strong>Sparsh</strong>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <ul class="socials"></ul>
+      <small>&copy; <span id="year">2026</span> Sparsh</small>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
