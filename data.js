@@ -31,14 +31,14 @@ const projects = [
     title: "Personal Portfolio Website",
     text: "This site. A place to share what I'm learning and building.",
     tech: ["HTML", "CSS", "JavaScript"],
-    status: "In Progress",
+    status: "completed",
     url: ""
   },
   {
     title: "Restaurant Website Demo",
     text: "A sample restaurant site with a menu, opening hours and contact details.",
     tech: ["HTML", "CSS", "JavaScript"],
-    status: "Planned",
+    status: "completed",
     url: ""
   }
 ];
