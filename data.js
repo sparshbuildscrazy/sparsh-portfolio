@@ -39,6 +39,6 @@ const projects = [
     text: "A sample restaurant site with a menu, opening hours and contact details.",
     tech: ["HTML", "CSS", "JavaScript"],
     status: "completed",
-    url: ""
+    url: "https://sparshbuildscrazy.github.io/the-urban-tandoor-demo/"
   }
 ];
